@@ -4,5 +4,6 @@ pydantic>=2.9.0
 numpy==2.0.2
 pandas==2.2.3
 scikit-learn==1.5.2
+imbalanced-learn==0.12.4
 xgboost==2.1.2
 joblib==1.4.2
