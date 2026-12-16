@@ -1,0 +1,15 @@
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.jupyter_runtime/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
