@@ -72,6 +72,15 @@ class PatientInput(BaseModel):
     ane: Optional[str] = None
 
 
+@app.api_route("/", methods=["GET", "HEAD"])
+def root():
+    return {
+        "service": "NephroIQ CKD Stacking Ensemble API",
+        "status": "online",
+        "health": "/api/health",
+        "docs": "/docs",
+    }
+
 @app.get("/api/health")
 def health_check():
     return {
